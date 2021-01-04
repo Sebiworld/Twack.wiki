@@ -36,3 +36,8 @@ class ImageView extends TwackComponent {
   }
 }
 ```
+
+***
+
+[**:arrow_right: Continue with 8: Ajax-Output**](https://github.com/Sebiworld/Twack/wiki/8:-Ajax-Output)  
+[:arrow_left: Back to 6: Named components](https://github.com/Sebiworld/Twack/wiki/6:-Named-components)
