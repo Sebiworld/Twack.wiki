@@ -98,3 +98,8 @@ echo $myComponent->render();
 ```
 
 The example above would instruct the component to use the view `site/templates/components/general/page_title_output/only_description.view.php`.
+
+***
+
+[**:arrow_right: Continue with 4: Asset Handling**](https://github.com/Sebiworld/Twack/wiki/4:-Asset-handling)  
+[:arrow_left: Back to 2: Naming conventions & component variants](https://github.com/Sebiworld/Twack/wiki/2:-Naming-conventions-&-component-variants)
