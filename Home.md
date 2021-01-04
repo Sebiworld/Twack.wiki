@@ -2,6 +2,10 @@
 
 Welcome to Twack! Twack helps you build well-structured and maintainable ProcessWire-projects. Inspired by [angular](https://angular.io).
 
+[![Current Version](https://img.shields.io/github/v/tag/Sebiworld/Twack?label=Current%20Version)](https://img.shields.io/github/v/tag/Sebiworld/Twack?label=Current%20Version) [![Current Version](https://img.shields.io/github/issues-closed-raw/Sebiworld/Twack?color=%2356d364)](https://img.shields.io/github/issues-closed-raw/Sebiworld/Twack?color=%2356d364) [![Current Version](https://img.shields.io/github/issues-raw/Sebiworld/Twack)](https://img.shields.io/github/issues-raw/Sebiworld/Twack)
+
+<a href="https://www.buymeacoffee.com/Sebi.dev" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
+
 |||
 | ------------------: | ------------------------------------------------------------ |
 | ProcessWire-Module: | [https://modules.processwire.com/modules/twack/](https://modules.processwire.com/modules/twack/) |
