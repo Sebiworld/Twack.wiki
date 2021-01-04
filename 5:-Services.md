@@ -92,3 +92,8 @@ class NewsService extends TwackComponent {
 _site/templates/services/news\_service.class.php_
 
 We can call `$this->getService('NewsService');` in many components and then use the service's functions. Twack will look for the class in our services-directory and make a singleton-instance out of it. I think, to avoid name-conflicts with the "normal" components its a good convention to add "Service" as a suffix to every service-class.
+
+***
+
+[**:arrow_right: Continue with 6: Named components**](https://github.com/Sebiworld/Twack/wiki/6:-Named-components)  
+[:arrow_left: Back to 4: Asset handling](https://github.com/Sebiworld/Twack/wiki/4:-Asset-handling)
