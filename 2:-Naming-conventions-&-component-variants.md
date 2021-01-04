@@ -21,3 +21,8 @@ $myComponent = wire('twack')->getNewComponent('HalloWelt');
 ```
 
 Every `HalloWelt` component will now have the title "Hallo Welt!" for default, while the `HelloWorld` components still have "Hello World!" as default. I recommend to not overstrain the alias functionality - finding the original component for an alias can take a while and make your code less readable.
+
+***
+
+[**:arrow_right: Continue with 3: Component Parameters**](https://github.com/Sebiworld/Twack/wiki/3:-Component-Parameters)  
+[:arrow_left: Back to 1: Home](https://github.com/Sebiworld/Twack/wiki)
