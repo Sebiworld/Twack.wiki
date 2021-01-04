@@ -1,4 +1,4 @@
-![twack-configuration](https://raw.githubusercontent.com/Sebiworld/Twack/master/documentation/media/twack-configuration.png)
+[[/media/twack-configuration.png|twack-configuration]]
 
 Twack allows you to change the **location** of the directories, where it looks for component- and service-classes. Change it to any location you like - they don't have to stay in your site/templates/ folder, if you want to have them somewhere else.
 
