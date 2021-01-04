@@ -177,3 +177,7 @@ We use [SemVer](http://semver.org/) for versioning. For the versions available, 
 ## License
 
 This project is licensed under the Mozilla Public License Version 2.0 - see the [LICENSE.md](LICENSE.md) file for details.
+
+***
+
+[**:arrow_right: Continue with 2: Naming conventions & component variants**](https://github.com/Sebiworld/Twack/wiki/2:-Naming-conventions-&-component-variants)  
