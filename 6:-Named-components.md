@@ -7,3 +7,8 @@ $this->addComponent('Tags', ['name' => 'tagcloud']);
 ```
 
 The argument `name` identifies our `Tags`-instance as a named child-component. A named component will not be added to `$this->childComponents`, but it is individually accessible via `$this->getComponent('tagcloud')`. You can add multiple named child-components. The name of the components is not dependent on the component's class name. You can choose any name you want.
+
+***
+
+[**:arrow_right: Continue with 7: Global components**](https://github.com/Sebiworld/Twack/wiki/7:-Global-components)  
+[:arrow_left: Back to 5: Services](https://github.com/Sebiworld/Twack/wiki/5:-Services)
