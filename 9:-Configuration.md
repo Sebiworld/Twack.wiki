@@ -9,3 +9,7 @@ Additionally, it is possible to give Twack the path to a **manifest.json**-file,
 ```php
 <script src="<?= wire('config')->urls->templates; ?>assets/js/<?= Twack::getManifestFilename('main.js'); ?>"></script>
 ```
+
+***
+
+[:arrow_left: Back to 8: Ajax-Output](https://github.com/Sebiworld/Twack/wiki/8:-Ajax-Output)
