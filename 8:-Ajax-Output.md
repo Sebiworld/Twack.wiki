@@ -112,3 +112,8 @@ The output of this component will be something like that:
 You see, that you can collect the outputs of all sub-components in an array. Another approach could be to merge the data, to get  output that is not nested. You are free to do anything you want.
 
 As you might have noticed, I also took the chance to demonstrate a little helper function. The function `getAjaxOf()` is included in every TwackComponent and delivers simple output from some very common Processwire classes. It can transform objects of ProcessWire's `Page`, `PageArray`, `Template`, `PageImage`, `PageFile` and `PageFiles` to arrays with the basic data that they contain.
+
+***
+
+[**:arrow_right: Continue with 9: Configuration**](https://github.com/Sebiworld/Twack/wiki/9:-Configuration)  
+[:arrow_left: Back to 7: Global components](https://github.com/Sebiworld/Twack/wiki/7:-Global-components)
