@@ -162,6 +162,12 @@ We now have created a basic Twack-component and you now the general concepts how
 
 ## Changelog
 
+### Changes in 2.1.4 (2021-01-04)
+
+* Improved documentation
+  * Moved most contents of README to Wiki
+  * added page-links
+
 ### Changes in 2.1.3 (2020-06-14)
 
 * Made Twack available as API-variable like `wire('twack')` . (Thanks to @BernhardBaumrock)
