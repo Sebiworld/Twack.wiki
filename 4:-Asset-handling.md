@@ -39,3 +39,8 @@ $this->addStyle(
 ```
 
 This will add exactly the url you passed.
+
+***
+
+[**:arrow_right: Continue with 5: Services**](https://github.com/Sebiworld/Twack/wiki/5:-Services)  
+[:arrow_left: Back to 3: Component Parameters](https://github.com/Sebiworld/Twack/wiki/3:-Component-Parameters)
