@@ -161,6 +161,8 @@ We now have created a basic Twack-component and you now the general concepts how
 <a name="changelog"></a>
 
 ## Changelog
+### Changes in 2.2.0 (2021-10-28)
+* JSON-API: Use AppApi (if installed) to add a 'tpage' endpoint. See more at [https://github.com/Sebiworld/Twack/wiki/8:-Ajax-Output](https://github.com/Sebiworld/Twack/wiki/8:-Ajax-Output)
 
 ### Changes in 2.1.4 (2021-01-04)
 
