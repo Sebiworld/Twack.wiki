@@ -16,7 +16,6 @@ Welcome to Twack! Twack helps you build well-structured and maintainable Process
 
 <a name="features"></a>
 
-
 ## Features
 
 * Create  **components** ! Twack components are designed for reusability and encapsulating a set of features for easy maintainability. They can handle hierarchical or recursive use (child components).
@@ -161,6 +160,11 @@ We now have created a basic Twack-component and you now the general concepts how
 <a name="changelog"></a>
 
 ## Changelog
+
+### Changes in 2.2.1 (2021-10-31)
+
+* Api: Add optional `lang` param to select a language in multilang environments
+
 ### Changes in 2.2.0 (2021-10-28)
 * JSON-API: Use AppApi (if installed) to add a 'tpage' endpoint. See more at [https://github.com/Sebiworld/Twack/wiki/8:-Ajax-Output](https://github.com/Sebiworld/Twack/wiki/8:-Ajax-Output)
 

@@ -12,7 +12,9 @@ Since version 2.2.0 Twack will automatically check if AppApi is installed and wi
 | **/api/tpage/42** | Will call the page with id=`42` |
 | **/api/tpage/my/test/page** | Calls your page with path `my/test/page` |
 
-We will now, as announced, take care of the JSON issues of our components. First of all, you should know that the following command, called before the render process, forces Twack to initiate the Ajax output:
+You can add the parameter `lang` with a language code to return contents for a non-default language in a multi language environment.
+
+We will now, as announced, take care of the JSON outputs by our components. First of all, you should know that the following command, called before the render process, forces Twack to initiate the Ajax output:
 
 ```php
 wire('twack')->enableAjaxResponse();
